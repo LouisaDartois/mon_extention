@@ -1,0 +1,10 @@
+# Dépendances Python du projet automata_extensions
+
+# Bibliothèque originale de manipulation des automates
+automata-lib>=9.2.0
+
+# Visualisation et export graphique
+graphviz>=0.20.3
+
+# Exécution des tests
+pytest>=8.0.0
